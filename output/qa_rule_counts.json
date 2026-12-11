@@ -1,0 +1,16 @@
+{
+  "chokepoints": {
+    "duplicate_rows_dropped": 0,
+    "missing_days_found": 0,
+    "zero_days_found": 2199,
+    "outliers_removed": 124,
+    "values_filled_by_interpolation": 108
+  },
+  "ports": {
+    "duplicate_rows_dropped": 0,
+    "missing_days_found": 0,
+    "zero_days_found": 1060921,
+    "outliers_removed": 344,
+    "values_filled_by_interpolation": 334
+  }
+}

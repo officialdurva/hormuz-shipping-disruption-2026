@@ -1,0 +1,16 @@
+# Raw PortWatch downloads: large, and not ours to redistribute. Download them yourself (see README).
+data/raw/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

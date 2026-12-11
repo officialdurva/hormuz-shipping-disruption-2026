@@ -1,0 +1,54 @@
+{
+  "source": "IMF PortWatch (https://portwatch.imf.org), public ArcGIS API",
+  "tables": [
+    {
+      "service": "PortWatch_ports_database",
+      "file": "PortWatch_ports_database.csv",
+      "query_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/PortWatch_ports_database/FeatureServer/0/query",
+      "where": "1=1",
+      "fields": "*",
+      "rows": 2071,
+      "retrieved_utc": "2026-12-11T01:04:25Z"
+    },
+    {
+      "service": "PortWatch_chokepoints_database",
+      "file": "PortWatch_chokepoints_database.csv",
+      "query_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/PortWatch_chokepoints_database/FeatureServer/0/query",
+      "where": "1=1",
+      "fields": "*",
+      "rows": 28,
+      "retrieved_utc": "2026-12-11T01:04:26Z"
+    },
+    {
+      "service": "Daily_Chokepoints_Data",
+      "file": "Daily_Chokepoints_Data.csv",
+      "query_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
+      "where": "1=1",
+      "fields": "*",
+      "rows": 81116,
+      "retrieved_utc": "2026-12-11T01:04:36Z",
+      "first_date": "2019-01-01",
+      "last_date": "2026-12-06"
+    },
+    {
+      "service": "Daily_Ports_Data",
+      "file": "Daily_Ports_Data.csv",
+      "query_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query",
+      "where": "date >= DATE '2024-01-01'",
+      "fields": "date,portid,portname,portcalls,portcalls_tanker,portcalls_dry_bulk,portcalls_container,import,export",
+      "rows": 2213899,
+      "retrieved_utc": "2026-12-11T01:43:09Z",
+      "first_date": "2024-01-01",
+      "last_date": "2026-12-04"
+    },
+    {
+      "service": "portwatch_disruptions_database",
+      "file": "portwatch_disruptions_database.csv",
+      "query_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/portwatch_disruptions_database/FeatureServer/0/query",
+      "where": "1=1",
+      "fields": "*",
+      "rows": 132,
+      "retrieved_utc": "2026-12-11T01:08:23Z"
+    }
+  ]
+}
