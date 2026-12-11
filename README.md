@@ -131,7 +131,7 @@ nearest chokepoints and the same 28 ports near Hormuz. Summary: `output/port_sum
 - **Transformations:** the figures here are derived, not PortWatch's own: series are cleaned (spikes removed,
   short gaps filled) and averaged over date windows, as described under Method. This project is independent and
   not endorsed by or affiliated with the IMF. Reuse of the data is subject to the
-  [IMF copyright and usage terms](https://www.imf.org/en/about/copyright-and-terms).
+  [IMF copyright and usage terms](https://www.imf.org/en/about/copyright-and-terms). The MIT licence in `LICENSE` covers the code only, not the data.
 - Five tables, all through the public ArcGIS API (`python -m pw.get_data`): `PortWatch_ports_database`,
   `PortWatch_chokepoints_database`, `Daily_Chokepoints_Data`, `Daily_Ports_Data` (from 1 Jan 2024 only: the
   full table is about 6 million rows; calls by vessel type plus estimated import and export tonnes) and `portwatch_disruptions_database`.
